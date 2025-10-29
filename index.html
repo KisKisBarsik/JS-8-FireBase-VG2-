@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS #8</title>
+    <link rel="shortcut icon" href="./CSS/Icons/home.png">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+    <div class="mainDiv">
+
+        <label class="nameTitle">Write down your name:</label>
+        <input type="text" id="name" placeholder="Name..." maxlength="40">
+
+        <label class="emailTitle">Write down your email address:</label>
+        <input type="email" id="email" placeholder="Email..." maxlength="40">
+
+        <label class="imageTitle">Write down link for your image:</label>
+        <input type="text" id="imageUrl" placeholder="Image url..." maxlength="340">
+
+        <label class="genderAndUserTitle">Select your gender and write down a user id</label>
+        <div class="rowDiv">
+
+            <select name="gender" id="genderBox">
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+            </select>
+
+            <input type="number" id="userId" placeholder="User id..." max="99">
+
+        </div>
+
+        <hr class="lineN1">
+
+        <div class="buttons">
+            <button id="insert">INSERT</button>
+            <!-- <button id="select">SELECT</button> -->
+            <button id="update">UPDATE</button>
+            <!-- <button id="delete">DELETE</button> -->
+            <button id="dataPage">DATA PAGE</button>
+        </div>
+
+    </div>
+
+
+
+    <div class="additionalInfo">
+
+        <hr class="lineN2">
+
+        <label class="explanationSide2">Here you can write down your User ID and find or delete information from database</label>
+        <input type="number" class="userIdN2" placeholder="User id..." max="99">
+
+        <div class="buttons">
+            <button id="select">SELECT</button>
+            <button id="delete">DELETE</button>
+            <button id="fieldsPage">FIELDS PAGE</button>
+        </div>
+
+        <hr class="lineN3">
+
+        <img src="" id="imageUrlInfo" alt="Your image"></img>
+        <p id="nameInfo"></p>
+        <p id="emailInfo"></p>
+        <p id="genderInfo"></p>
+
+        <hr class="lineN4">
+
+    </div>
+
+
+    <script src="./script.js" type="module">
+
+        // // Enter funksjon
+
+        // searchInput.addEventListener("keypress", function(event) {
+
+        //   // If the user presses the "Enter" key on the keyboard
+
+        //   if (event.key === "Enter") {
+
+        //     // Cancel the default action, if needed
+        //     event.preventDefault();
+
+        //     // Trigger the button element with a click
+        //     submitBtn.click();
+
+        //   }
+
+        // })
+
+    </script>
+    
+</body>
+</html>
